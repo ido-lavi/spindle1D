@@ -179,4 +179,5 @@ before this field was added do not have it.
 If you use this code, please cite:
 
 > I. Lavi, S. Fürthauer, D. Needleman, and M. Shelley,
-> "*Proliferating against the current: how multistep branching nucleation can sort microtubule polarity in the spindle*."
+> "*Proliferating against the current: how multistep branching nucleation can sort microtubule polarity in the spindle*,"
+> arXiv:2611.16200 (2026). https://arxiv.org/abs/2611.16200
